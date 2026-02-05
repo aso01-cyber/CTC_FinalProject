@@ -1,0 +1,85 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Archive</title>
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Browse through</title>
+        <link rel="stylesheet" href="figure.css">
+       
+    </head>
+    <body>
+
+     <img src="figurecursor.png" id="cursor" alt="memories">
+
+     <a href="home.html" class="house">
+  <img src="figurehouse.png" width="100px" alt="backhome"></a>
+
+    <div class="flex">
+            <img class="image draggable" src="Figures/1.jpeg" alt="one">
+            <img class="image draggable" src="Figures/2.jpeg" alt="two">
+            <img class="image draggable" src="Figures/3.jpeg" alt="three">
+            <img class="image draggable" src="Figures/4.jpeg" alt="four">
+            <img class="image draggable" src="Figures/5.jpeg" alt="five">
+            <img class="image draggable" src="Figures/6.jpeg" alt="six">
+            <img class="image draggable" src="Figures/7.jpeg" alt="seven">
+            <img class="image draggable" src="Figures/8.jpeg" alt="eight">
+            <img class="image draggable" src="Figures/9.jpeg" alt="nine">
+            <img class="image draggable" src="Figures/10.jpeg" alt="ten">
+            <img class="image draggable" src="Figures/11.jpeg" alt="eleven">
+            <img class="image draggable" src="Figures/12.jpeg" alt="tweleve">
+            <img class="image draggable" src="Figures/13.jpeg" alt="thirteen">
+            <img class="image draggable" src="Figures/14.jpeg" alt="fourteen">
+            <img class="image draggable" src="Figures/15.jpeg" alt="fifteen">
+            <img class="image draggable" src="Figures/16.jpeg" alt="sixteen">
+            <img class="image draggable" src="Figures/17.jpeg" alt="seventeen">
+            <img class="image draggable" src="Figures/18.jpeg" alt="eighteen">
+            <img class="image draggable" src="Figures/19.jpeg" alt="nineteen">
+            <img class="image draggable" src="Figures/20.jpeg" alt="twenty">
+            <img class="image draggable" src="Figures/21.jpeg" alt="twentyone">
+            <img class="image draggable" src="Figures/22.jpeg" alt="twentytwo">
+            <img class="image draggable" src="Figures/23.jpeg" alt="twentythree">
+            <img class="image draggable" src="Figures/24.jpeg" alt="twentyfour">
+
+
+
+        </div>
+    
+
+      <div id="curtains">
+         <img
+        class="curtain-img"
+        src="figurecurtain.gif">
+
+
+        <img src="figurebubbles.GIF" class="bubbles">
+        
+
+    <script src="figure.js"></script>
+
+    <script>
+const cursor = document.getElementById("cursor");
+let mouseX = 0, mouseY = 0;
+let cursorX = 0, cursorY = 0;
+
+document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+});
+
+function animate() {
+    cursorX += (mouseX - cursorX) * 0.2;
+    cursorY += (mouseY - cursorY) * 0.2;
+    cursor.style.left = cursorX + "px";
+    cursor.style.top = cursorY + "px";
+    requestAnimationFrame(animate);
+}
+animate(); 
+  </script>
+
+
+</body>
+</html>
+     

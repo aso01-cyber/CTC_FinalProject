@@ -1,0 +1,85 @@
+body {
+ background-image: url(musicbackground.jpg);
+ overflow: hidden;
+}
+
+
+#musictime {
+  position: relative;
+  top: 150px; 
+  left: 190px; 
+  z-index: 5;
+}
+
+.jam {
+  position: fixed;
+  top: 0px;            
+  left: 660px;           
+  width: 200px;
+  height: 190px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+
+.glitter {
+   position: fixed;
+    top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.rin {
+  position: absolute;
+  top: 90px;     
+  left: 300px;
+  transform: translateX(-50%);
+  width: 155px;
+  z-index: 10; 
+  pointer-events: none;
+}
+
+.dancer {
+  position: absolute;
+  top: 520px;     
+  left: 650px;
+  transform: translateX(-50%);
+  width: 200px;
+  pointer-events: none;
+  z-index: 10; 
+}
+
+.music-card   {
+    position: fixed;
+    font-family: "Ribeye", serif;
+    color:rgb(234, 126, 129);
+    text-shadow: 2px 2px 4px rgb(161, 172, 244);
+    text-align: center;
+    list-style: none;
+    padding: 10px;  
+    top: 200px;          
+    right: 120px; 
+    width: 600px;        
+    height: 420px;        
+    flex-direction: column;
+    display: flex;
+    background: #e2f0bf;
+    padding: 16px;
+    box-sizing: border-box;
+    --r: 13px;
+  mask: 
+    linear-gradient(#000 0 0) no-repeat
+     50%/calc(100% - 2*var(--r)) calc(100% - 2*var(--r)), 
+    radial-gradient(farthest-side,#000 97%,#0000) 
+     0 0/calc(2*var(--r)) calc(2*var(--r)) round;
+}
+
+ul {
+    font-family: "Ribeye", serif;
+    color:rgb(234, 126, 129);
+    text-align: center;
+    list-style: none;
+}

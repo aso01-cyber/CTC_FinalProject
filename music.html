@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>musicyay</title>
+      <link rel="stylesheet" href="music.css">
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Ribeye&display=swap');
+
+    </style>
+<script type="text/javascript">
+var sounds = [
+"music Alright Heartcatch Precure.mp3", 
+"music Girl meets NUMBER GIRL.mp3", 
+"music Guitar, Loneliness and Blue Planet.mp3",
+"music chainsawman.mp3",
+"music deathrabbits.mp3",
+"music hanae.mp3",
+"music Lonely in Gorgeous.mp3",
+"music shugo chara.mp3",
+"music soldier game.mp3",
+"music Toki yo tomare illit.mp3",
+];
+
+function StartOrStop(img) {
+    var audie = document.getElementById("myAudio");
+
+    if (audie.paused)  {
+        audie.src = sounds[Math.floor(Math.random() * sounds.length)];
+        audie.play(); img.src = "musiccdmotion.GIF"; img.style.width = "500px"; 
+    } else {
+        audie.pause(); img.src = "musiccd.png";  
+    }
+}
+    
+</script>
+
+<script type="text/javascript">
+function changeImage(element) {
+     element.src = element.bln ? "musicd.png" : "musiccdmotion.GIF";
+     element.bln = !element.bln;  
+ }
+</script>
+     
+  </head>
+
+<body>
+
+
+    <audio id="myAudio"></audio>
+
+    <div id="musictime">
+  <img src="musiccd.png" id="changer" onclick="StartOrStop(this)" width="500px">
+</div>
+
+    <img src="musicfalling.GIF" class="glitter">
+    <img src="musicjam.GIF" class="jam">
+    <img src="musicrin.GIF" class="rin">
+    <img src="musicdance.GIF" class="dancer">
+
+    <div class="reel-container">
+
+  <div class="music-card">
+    <h2>⋆˚꩜｡Random Tunes⋆˚꩜｡</h2>
+   <ul>
+      <li>⋆HIT THE CD TO PLAY⋆</li>
+<br>
+  <li>Alright ! Heartcatch Precure</li>
+  <li>Kinokoteikoku - Girl Meets Number Girl</li>
+  <li>HAWATARI NIOKU CENTI [2-hundred-million-centimeter-long blades]</li>
+  <li>Hanae</li>
+  <li>Toki Yo Tomare!</li>
+  <li>Lonely in Gorgeous</li>
+  <li>Omakase Guardian</li>
+  <li>Soldier Game</li>
+  <li>Guitar, Loneliness and Blue Planet</li>
+  <li>Hell Near Bucho</li>
+</ul>
+  </div>
+
+</body>
+</html>

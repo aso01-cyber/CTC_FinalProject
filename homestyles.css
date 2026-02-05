@@ -1,0 +1,56 @@
+body{
+
+    background-position: center;
+    background-size: cover;
+    background-repeat: repeat;
+    background-image: url(homebackground.GIF);
+    margin: 0;
+    cursor: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.cake{
+    justify-content: center;
+    align-items: center;
+
+}
+
+.relative {
+    position: relative;
+}
+
+.house {
+    width: 400px;
+    display: block;
+}
+
+.dooropen {
+    position: absolute;
+    width: 400px;
+    top: 48%;      
+    left: 51%;    
+    transform: translate(-50%, -50%);
+    width: 105%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 0;
+}
+
+.dooropen:hover {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+    cursor: none;
+}
+
+#cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 59px;          
+    pointer-events: none;  
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}

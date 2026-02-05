@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Welcome Home</title>
+    
+    <link rel="stylesheet" href="indexstyle.css">
+    <styles>
+   
+    </styles>
+    </head>
+    <body>
+
+           <img src="indexcursor.png" id="cursor" alt="cinamoroll">
+ 
+
+	<div class="carpet-container">
+  <img src="indexcarpet.png" class="carpet-img" alt="carpet" width="420px">
+
+
+<a href="books.html" class="item books">
+    <img src="indexbooks.PNG" alt="books">
+    </a>
+    
+<a href="camera.html" class="item camera">
+    <img src="indexcamera.PNG" alt="camera">
+    </a>
+
+<a href="laptop.html" class="item laptop">
+    <img src="indexlaptop.PNG" alt="laptop">
+    </a>
+
+<a href="figure.html" class="item figure">
+    <img src="indexfigure.PNG" alt="figure">
+    </a>
+
+<a href="music.html" class="item music">
+    <img src="indexmusic.PNG" alt="music">
+    </a>
+
+  <img src="indexpudding.GIF" class="pudding" alt="pudding">
+  <img src="indexflower.GIF" class="flower" alt="flowergif">
+       
+    <div id="curtains">
+         <img
+        class="curtain-img"
+        src="indexcurtain.gif">
+</div>
+<img src="indexbutterflies.GIF" class="butterflies" alt="butterflies">
+<img src="indexangel.GIF" class="angels" alt="angelsanrio">
+<img src="indexcloud.GIF" class="cloud cloud-moving" alt="rainingcloud">
+    </div>
+
+<img src="indexstars.GIF" class="stars">
+
+<script>
+const cursor = document.getElementById("cursor");
+let mouseX = 0, mouseY = 0;
+let cursorX = 0, cursorY = 0;
+
+document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+});
+
+function animate() {
+    cursorX += (mouseX - cursorX) * 0.2;
+    cursorY += (mouseY - cursorY) * 0.2;
+    cursor.style.left = cursorX + "px";
+    cursor.style.top = cursorY + "px";
+    requestAnimationFrame(animate);
+}
+animate();
+
+</script>
+	
+	 
+    </body>
+</html>

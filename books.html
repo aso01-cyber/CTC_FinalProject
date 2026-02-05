@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Word Vomit</title>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.11/lib/p5.min.js"></script>
+  <link rel="stylesheet" href="books.css">
+</head>
+<body>
+    <img src="bookcursor.png" id="cursor" alt="pencil">
+
+    <a href="home.html" class="back">
+    <img src="bookgoback.gif" alt="arrow" width="100px">
+    </a>
+
+  <script src="books.js"></script>
+<script>
+const cursor = document.getElementById("cursor");
+let mouseX = 0, mouseY = 0;
+let cursorX = 0, cursorY = 0;
+
+document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+});
+
+function animate() {
+    cursorX += (mouseX - cursorX) * 0.2;
+    cursorY += (mouseY - cursorY) * 0.2;
+    cursor.style.left = cursorX + "px";
+    cursor.style.top = cursorY + "px";
+    requestAnimationFrame(animate);
+}
+animate(); 
+  </script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selfie Maxx</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-P359BXFHFK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-P359BXFHFK');
+  </script>
+
+    <link rel="stylesheet" href="camera.css">
+</head>
+<body>
+
+
+  <div class="logo">
+    <img src="camerawelcome.GIF" width=600px alt="Logo">
+  </div>
+  <div class="photobooth-container" id="booth">
+    <div class="bubble-container"></div>
+    <div class="countdown-timer">3</div>
+    <canvas id="finalCanvas" width="1176" height="1470"></canvas>
+    <video id="liveVideo" autoplay playsinline muted></video>
+    <img class="frame-overlay" src="cameraframe.png" alt="frame overlay" />
+  </div>
+
+   <div class="controls">
+    <button id="takePhoto">Capture</button>
+    <button id="readyButton" disabled style="display: none;">Ready</button>
+  </div>
+
+  </div>
+
+  <img src="camerabacking.GIF" class="sparkles">
+    
+  <a href="home.html" class="back">
+    <img src="cameragoback.png" alt="arrow" width="200px">
+    </a>
+
+  <script src="camera.js"></script>
+   <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const buttons = document.querySelectorAll("button");
+
+    buttons.forEach(button => {
+      button.addEventListener("click", function () {
+        if (typeof gtag === 'function') {
+          gtag("event", "button_click", {
+            button_id: button.id || "no-id",
+            button_text: button.innerText.trim() || "no-text"
+          });
+          console.log("GA event sent:", button.id, button.innerText);
+        }
+      });
+    });
+  });
+  </script> 
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"e429b7b34a54490a9f66da5e944acf82","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+
+
+</body>
+</html>

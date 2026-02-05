@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>Welcome to my cake home</title>
+    
+    <link rel="stylesheet" href="homestyles.css">
+    <styles>
+   
+    </styles>
+    </head>
+    <body>
+
+    <div class="relative">
+        <img src="homehouse.png" alt="house" class="house">
+        <a href="home.html">
+            <img src="homedoor.png" alt="door open" class="dooropen">
+        </a>
+    </div>
+
+    <img src="homecursor.png" id="cursor" alt="doll">
+
+<script>
+const cursor = document.getElementById("cursor");
+let mouseX = 0, mouseY = 0;
+let cursorX = 0, cursorY = 0;
+
+document.addEventListener("mousemove", (e) => {
+    mouseX = e.clientX;
+    mouseY = e.clientY;
+});
+
+function animate() {
+    cursorX += (mouseX - cursorX) * 0.2;
+    cursorY += (mouseY - cursorY) * 0.2;
+    cursor.style.left = cursorX + "px";
+    cursor.style.top = cursorY + "px";
+    requestAnimationFrame(animate);
+}
+animate();
+
+</script>
+    
+    </body>
+</html>
